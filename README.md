@@ -27,6 +27,7 @@ Reach out to me at: [`https://www.linkedin.com/in/cole-bowman`](https://www.link
 - Recent Project: Worked on the Summer Project with DGA @ Cornell to make <a href="https://dgacornell.itch.io/cumulo-climb">Cumulo-Climb</a>!
 - Recent Interest: Digital photography!
 - Recent Favorites: <i>Punch-Drunk Love</i>!
+- Now Working On: <a href="https://github.com/cornelldga/Veil-Sur">Veil-Sur</a>
 
 
 
